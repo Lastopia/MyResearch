@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Experiment Report.md",
+                "file": "实验失败的总结.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Experiment Report"
+              "title": "实验失败的总结"
             }
           }
         ]
@@ -42,7 +42,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -175,22 +177,25 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "media-extended:Open media": false,
-      "templater-obsidian:Templater": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "bases:新建数据库": false
+      "bases:新建数据库": false,
+      "media-extended:Open media": false,
+      "templater-obsidian:Templater": false
     }
   },
   "active": "5ad8e0cf028e9d52",
   "lastOpenFiles": [
+    "Research Report.md",
+    "实验失败的总结.md",
+    "Research4/结果分析.md",
+    "研究随笔与实验日志.md",
     "MyResearch",
     "README.md",
-    "Research Report.md",
     "Experiment Report.md",
     "output/tmp_phase6_record_check/reports",
     "output/tmp_phase6_record_check/tables",
@@ -201,7 +206,6 @@
     "output/tmp_interpret_resume_check/raw_metrics",
     "output/tmp_interpret_resume_check/reports",
     "output/tmp_interpret_resume_check/tables",
-    "output/tmp_interpret_resume_check/figures",
     "output/tmp_scheduler_shard_check/train_shards/std_seed42/figures/std_loss_all_seeds.png",
     "output/tmp_scheduler_shard_check/train_shards/std_seed42/figures/std_seed42_layer0_toeplitz_deviation_by_head.png",
     "output/tmp_scheduler_shard_check/train_shards/std_seed42/figures/std_seed42_layer0_distance_by_head.png",

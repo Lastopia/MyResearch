@@ -1,4 +1,6 @@
 {
   "cssTheme": "Border",
-  "theme": "system"
+  "theme": "system",
+  "showRibbon": true,
+  "baseFontSizeAction": true
 }

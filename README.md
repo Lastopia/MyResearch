@@ -9,7 +9,8 @@
 | `Research2` | Transformer attention、FFN 与 loss 机制变体 |
 | `Research3` | RoPE、ALiBi、CABLE 与 RA-CABLE 对照实验      |
 | `Research4` | FFN Concept Subspace Bus V2           |
-| `Research5` | 双曲空间研究                                |
+| `Research5` | RSI研究                                 |
+|             |                                       |
 
 ## 仓库约定
 
